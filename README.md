@@ -1020,21 +1020,6 @@ Vite may select another available port. Check the terminal output for the actual
 
 ---
 
-## 🔒 Security Considerations
-
-- Store secrets in environment variables.
-- Keep `.env` files outside version control.
-- Use hashed passwords.
-- Enforce authorization on backend routes.
-- Validate API inputs.
-- Use parameterized queries or SQLAlchemy.
-- Restrict database permissions.
-- Disable demo accounts in production.
-- Load only trusted Joblib or pickle model files.
-- Configure CORS appropriately before deployment.
-
----
-
 ## 🚀 Future Enhancements
 
 - Automated integration with official government data APIs.
@@ -1042,16 +1027,6 @@ Vite may select another available port. Check the terminal output for the actual
 - More advanced time-series forecasting.
 - Geospatial resource shortage prediction.
 - Weather-aware resource forecasting.
-- District-level resource planning.
-- Automated model retraining.
-- Advanced agricultural profitability analysis.
-- SMS and email alert integration.
-- Mobile application support.
-- Explainable AI for resource predictions.
-- Cloud deployment and containerization.
-- Improved resource allocation optimization.
-- Automated model drift monitoring.
-- Multilingual farmer assistance.
 
 ---
 
