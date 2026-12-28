@@ -132,3 +132,5 @@ Login role tabs appear in order: **Admin**, **Analyst**, **Farmer**, **Citizen**
 | **Analyst** | `analyst@resourcetwin.local` | `Analyst@123` | `/analyst` |
 | **Farmer** | `farmer@resourcetwin.local` | `Farmer@123` | `/farmer` |
 | **Citizen** | `citizen@resourcetwin.local` | `Citizen@123` | `/citizen` |
+#   R e s o u r c e - A i  
+ 
